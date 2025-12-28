@@ -1,0 +1,28 @@
+1. What is Linux?
+	Linux is an operating system (like Windows).
+	It helps you run programs and manage files on a computer.
+	It’s free, open-source, and very popular for servers.
+
+2. Linux Vs Windows
+        Linux                                   Windows
+        Free                                    Pain 
+        Highly Customizable                     Limited Customization
+        Very Secure                             More Virus-Prone
+        Mostly Servers Developers               Mostly Personal Computers
+        Community Support                       Official Microsoft Support
+
+3. GUI vs CLI 
+      GUI (Graphical User Interface):
+      Uses icons, windows, and buttons.
+      Easy for beginners (like Windows desktop).
+
+   CLI (Command Line Interface):
+      Uses text commands.
+      Faster and more powerful for advanced users.
+
+
+4. Why DevOps Engineers use mostly Linux 
+      Linux is stable and rarely crashes.
+      It’s secure and trusted for servers.
+      Most cloud platforms (AWS, Azure, GCP) run on Linux.
+      Easy to automate with scripts.

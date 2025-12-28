@@ -1,0 +1,9 @@
+1.	 What is devops engineer
+A DevOps Engineer is a tech professional who bridges software development (Dev) and IT operations (Ops) by automating and streamlining the entire software delivery process, focusing on collaboration, CI/CD pipelines, infrastructure as code, monitoring.Git
+
+2.	
+- whats is Git 
+Git is a free, open-source  used to track changes in files, most commonly source code during software development
+3.	
+- Git uses
+Git is the most widely used version control system (VCS) globally, used primarily to manage and track changes in source code during software development
